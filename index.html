@@ -1439,6 +1439,186 @@ body:has(#journal[open]){overflow:hidden}
  .wet .hintFocus span{display:block;margin-top:3px}
 }
 @media(max-width:360px){.wet .hintAsk .ic{display:none}.wet .hintHead{gap:2px}.wet .hintReview{padding-inline:4px}}
+/* 현장 브리핑 */
+.wet.briefing>.wetbar,.wet.briefing>.wrap,.wet.briefing>#notice{display:none}
+#orientation{--sky:#91cdd2;--light:#fbf4ce;--paper:#f3f6df;--deep:#15523e;min-height:100svh;background:linear-gradient(166deg,#edf3ed 30%,#dfece5);padding-bottom:24px}
+#orientation[data-tier="1"]{--sky:#88bdd0;--light:#f0faf2;--paper:#e3f3f4}
+#orientation[data-tier="2"]{--sky:#ffb491;--light:#fff4c8;--paper:#fff0d9}
+.brBound{width:min(1100px,93%);margin-inline:auto}
+.brNav{background:rgba(255,255,255,.77);border-bottom:1px solid #d6e1d8}
+.brNav .brBound,.brBack,.brRoute,.brRoute span,.brNav .brQuick{display:flex;align-items:center}
+.brNav .brBound{height:68px;gap:20px}
+.wet .brBack,.wet .brQuick{color:#43665b;font-size:14px;gap:8px;padding-block:11px}
+.wet #brTitle{font-size:18px;border-left:1px solid #c7d6cd;letter-spacing:-.6px;padding-left:20px}
+#brTitle:focus{outline:0}
+.brRoute{margin-left:auto;gap:15px;color:#526d61;font-weight:650;font-size:13px}
+.brRoute span{gap:6px}
+.brRoute span .ic{width:16px;color:#427b61}
+.brRoute>.ic{color:#91a79c;width:14px}
+.wet .brQuick{display:none}
+.brGrid{display:grid;grid-template-columns:minmax(0,2.16fr) minmax(314px,1fr);gap:22px;margin-top:clamp(23px,5vh,58px)}
+.brStory,.brSidebar{display:flex;flex-direction:column;overflow:hidden;border-radius:23px;border:1px solid #d9e3dc;background:white;box-shadow:0 8px 27px -10px #264b3b16}
+.brHero{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:198px;aspect-ratio:760/225;background:var(--paper)}
+.brScape{position:absolute;inset:0;z-index:-1;background:var(--paper)}
+.brScape svg{width:100%;height:100%;display:block}
+.brHeading{margin:0 5.6%;color:#153f34;padding-block:20px}
+.brLocation{color:#386349;display:flex;gap:6px;align-items:center;font-size:14px;font-weight:700}
+.brLocation .ic{width:16px}
+.brLocation i{width:3px;height:3px;border-radius:50%;margin-inline:3px;background:currentColor}
+.wet .brHeading h3{font-size:clamp(26px,3.25vw,40px);line-height:1.28;letter-spacing:-1.8px;margin:9px 0 12px;font-weight:850}
+.brReading,.brReading b{display:flex;align-items:center;gap:11px;font-size:14px;color:#3a5246;font-weight:650}
+.brReading b{gap:5px;color:#153f34;font-size:18px}
+.brTalk{padding:0 5% 20px;flex:1;display:flex;flex-direction:column}
+.brSteps{display:flex;gap:25px;border-bottom:1px solid #dce6df}
+.wet .brSteps button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:58px;font-size:14px;position:relative;color:#64776e;letter-spacing:-.45px}
+.brSteps button span{background:#edf3ef;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+.brSteps button[aria-pressed=true]{color:#1a6247}
+.brSteps button[aria-pressed=true]:after{content:'';display:block;position:absolute;bottom:-1px;width:100%;height:3px;background:#277854;border-radius:4px}
+.brSteps button[aria-pressed=true] span{background:#27694e;color:white}
+#brLines{display:flex;flex-direction:column;flex:1;gap:21px;padding-top:24px}
+.brLine{display:grid;grid-template-columns:64px 1fr;align-items:start;gap:17px}
+.brAvatar{border-radius:50%;overflow:hidden;aspect-ratio:1}
+.brAvatar svg{display:block;width:100%}
+.brWho{font-size:15px;font-weight:800;color:#1c644c;display:flex;align-items:center;gap:8px}
+.brWho small{font-weight:550;color:#677b73;font-size:12px}
+.brLine:nth-child(2) .brWho{color:#925428}
+.wet .brLine p{color:#2d4139;font-size:16px;font-weight:500;line-height:1.63;letter-spacing:-.43px;margin-top:4px}
+.brClue{display:flex;padding:13px 16px;align-items:baseline;background:#edf6f1;color:#345d4c;line-height:1.65;gap:9px;border-radius:12px;font-size:14px;margin-top:auto}
+.brClue>.ic{align-self:flex-start;margin-top:2px;color:#367959}
+.brClue b{color:#175139;margin-right:6px}
+.brPages,.brPages>div,.brPages button{display:flex;align-items:center;gap:8px}
+.brPages{justify-content:space-between;padding-top:12px}
+.brPages>div{gap:12px}
+.brPages button,.brIndex{font-size:13px;color:#5f786c;padding:10px 0}
+.brNum{font-size:12px;font-weight:700;color:#64776d}
+.wet .brNext{color:#226147;background:#fff;border:1px solid #c3dcd0;border-radius:10px;font-size:14px;padding:10px 15px}
+.wet .brNext:hover,.wet .brLevel:hover{background:#f3f9f5;border-color:#86b29a}
+.wet .brPrev:hover,.wet .brBack:hover,.wet .brSteps button:hover{color:#104d36}
+.wet .brSidebar{padding:25px 24px 24px}
+.wet .brChoose h3{font-size:20px;margin-bottom:16px}
+.brLevels{display:grid;gap:10px}
+.wet .brLevel{display:grid;align-items:center;text-align:left;grid-template-columns:auto 1fr auto;column-gap:12px;row-gap:5px;border:1px solid #dce6e0;border-radius:13px;padding:14px 16px}
+.wet .brLevel[aria-pressed=true]{background:#edf7ef;border-color:#317757;box-shadow:inset 0 0 0 .7px #317757}
+.brTier{display:flex;align-items:center;gap:6px;color:#236447;font-size:14px}
+.brLevel:nth-child(2) .brTier{color:#316780}
+.brLevel:nth-child(3) .brTier{color:#975222}
+.brFocus{font-weight:750;font-size:15px;letter-spacing:-.55px}
+.brRadio{display:grid;place-items:center;width:18px;height:18px;border:1px solid #c3d3c8;border-radius:50%;background:white}
+.brLevel[aria-pressed=true] .brRadio{background:#26694d;color:white;border-color:#26694d}
+.brRadio .ic{height:14px;width:14px;stroke-width:2.6}
+.brShort{grid-column:1/-1;font-size:13px;font-weight:500;color:#566e63}
+.brFacts{flex:1;display:flex;flex-direction:column}
+.brRules{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;align-content:center;padding:22px 4px}
+.brRules>div{display:grid;grid-template-columns:auto 1fr;gap:2px 7px;align-items:center}
+.brRules span{color:#567165;font-size:12px;font-weight:600}
+.brRules b{grid-column:2;font-size:16px}
+.brRules .ic{height:16px;width:16px;color:#69867a}
+.brWin{display:flex;gap:11px;align-items:start;padding:16px 2px 0;border-top:1px solid var(--line)}
+.brWin>.ic{margin-top:2px;color:#2c7456}
+.brWin strong{font-size:15px;color:#1f5943}
+.wet .brWin p{font-size:13px;line-height:1.6;margin-top:2px}
+.brBottom{text-align:center;padding-top:18px}
+.brBottom small{display:block;margin-bottom:9px}
+.wet .brGo{display:flex;align-items:center;justify-content:center;gap:9px;background:#1a6046;color:#fff;font-size:16px;border-radius:12px;width:100%;padding:15px 12px;box-shadow:0 3px 9px #346d4a22}
+.wet .brGo:hover{background:#114d38}
+@media(prefers-reduced-motion:no-preference){
+ .brLine,.brClue,.brHeading{animation:brIn .25s ease-out both}
+ .brLine:nth-child(2){animation-delay:.09s}
+ .brClue{animation-delay:.14s}
+ @keyframes brIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+}
+@media(min-width:871px) and (max-height:810px){
+ .brNav .brBound{height:55px}
+ .brGrid{margin-top:16px}
+ .brHero{min-height:0;aspect-ratio:auto;height:clamp(130px,22vh,178px)}
+ .brScape{top:-10%;bottom:-7%}
+ .brTalk{padding-bottom:14px}
+ .brSteps button{min-height:49px!important}
+ #brLines{gap:15px;padding-top:16px}
+ .brLine{grid-template-columns:56px 1fr}
+ .wet .brLine p{font-size:15px;line-height:1.54;margin-top:2px}
+ .brPages{padding-top:9px}
+ .brClue{padding:10px 14px;font-size:13px}
+ .wet .brSidebar{padding:18px 22px}
+ .wet .brChoose h3{margin-bottom:11px}
+ .wet .brLevel{padding:10px 13px;row-gap:3px}
+ .brRules{padding-block:13px;gap:8px 15px}
+ .brWin{padding-top:11px}.brBottom{padding-top:14px}
+ .wet .brGo{padding:12px}
+ #orientation{padding-bottom:14px}
+}
+@media(min-width:871px) and (max-width:1080px){
+ .brBound{width:95%}.brGrid{gap:14px}
+ .brScape:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--paper) 0%,transparent 65%)}
+ .brHero{min-height:0;max-height:172px}
+ .wet .brHeading h3{font-size:30px}
+ .brTalk{padding-inline:4.5%}
+ .wet .brLine p{font-size:15px}
+ .brLine{grid-template-columns:54px 1fr;gap:13px}
+ .brSteps{gap:15px}
+}
+@media(max-width:870px){
+ .wet .brQuick{display:flex;margin-left:auto;font-size:13px;gap:4px;color:#1a6247}
+ .brRoute{display:none}
+ .brBound{width:min(94%,650px)}
+ .brNav .brBound{height:55px;gap:12px}
+ .wet #brTitle{padding-left:12px;font-size:16px}
+ .brStory,.wet .brSidebar{display:contents}
+ .brGrid{display:flex;flex-direction:column;gap:0;margin-top:14px}
+ .brChoose{order:-1;padding:0 0 13px}
+ .brLevels{grid-template-columns:repeat(3,1fr);gap:7px}
+ .brChoose h3,.brShort,.brRadio{display:none}
+ .wet .brLevel{display:flex;flex-direction:column;gap:3px;padding:9px 3px;text-align:center;background:white;border-radius:11px}
+ .brTier{font-size:14px}.brFocus{font-size:12px;color:#456257;font-weight:600}
+ .brHero{border-radius:17px 17px 0 0;min-height:0;aspect-ratio:3.5}
+ .brHeading{margin:0 5%;padding-block:10px}
+ .wet .brHeading h3{font-size:clamp(21px,5.4vw,31px);letter-spacing:-1px;margin:4px 0}
+ .brLocation{font-size:12px;gap:3px}
+ .brLocation .ic,.brReading .ic{width:14px;height:14px}
+ .brReading,.brReading b{font-size:12px;gap:4px}
+ .brTalk{background:white;padding:0 4.5% 14px;border-radius:0 0 16px 16px}
+ .brSteps{justify-content:space-between;gap:6px}
+ .wet .brSteps button{min-height:50px;font-size:13px;gap:5px}
+ .brSteps button span{height:18px;width:18px;font-size:11px}
+ .brLine{gap:12px;grid-template-columns:49px 1fr}
+ .brWho{font-size:14px}.brWho small{font-size:11px}
+ .wet .brLine p{font-size:15px;line-height:1.6;margin-top:3px}
+ #brLines{padding-top:16px;gap:16px}
+ .brClue{font-size:13px;padding:10px 12px;gap:6px}
+ .brPages{padding-top:10px}
+ .wet .brNext{font-size:13px;padding:9px 12px}
+ .brFacts{background:white;margin-top:12px;border-radius:16px;padding:15px 4.5%}
+ .brRules{grid-template-columns:repeat(4,1fr);gap:8px;padding:0 0 13px}
+ .brRules>div{display:flex;flex-direction:column;gap:3px}
+ .brRules b{font-size:14px}
+ .brWin{padding-top:12px}.brWin strong{font-size:14px}
+ .wet .brWin p{font-size:12px}
+ .brBottom{padding-top:10px}.wet .brGo{padding-block:12px}
+}
+@media(max-width:490px){
+ .brHero{height:114px;aspect-ratio:auto}
+ .brScape:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--paper) 1%,color-mix(in srgb,var(--paper) 75%,transparent) 29%,transparent 65%)}
+ .brHeading{margin:0 4.5%}
+ .brLine{grid-template-columns:43px 1fr;gap:10px}
+ .brRules .ic{display:none}
+ .brLocation{font-size:11px}
+}
+@media(max-width:370px){
+ .brHero{height:96px}
+ .wet .brHeading h3{font-size:19px}
+ .brLocation{font-size:10px}
+ .brReading,.brReading b{font-size:11px}
+ .wet .brSteps button{font-size:12px;gap:3px}
+ .brSteps button span{width:16px;height:16px}
+ .brLine{grid-template-columns:36px 1fr;gap:8px}
+ .wet .brLine p{font-size:14px}
+ .brRules span{font-size:11px}
+ .wet .brBack{font-size:13px;gap:3px}
+}
+
+.brTip{display:block;margin-top:3px;font-size:13px;color:#486759}
+@media(max-width:870px){.brTip{font-size:12px}}
+@media(max-width:370px){.brFocus{font-size:11px}}
   </style>
 </head>
 
@@ -2181,6 +2361,7 @@ body:has(#journal[open]){overflow:hidden}
 
 
 <section id="gameScreen" class="wet" lang="ko" aria-label="습지 조사실">
+  <section id="orientation" hidden aria-label="현장 브리핑"></section>
   <div class="wetbar"><div class="wrap flex">
     <button class="plain home" data-act="exit" aria-label="메인으로" title="메인으로"><i data-ic="back"></i><span>메인</span></button>
     <div class="brand">습지 조사실</div>
@@ -3057,9 +3238,10 @@ window.startSimulation=()=>{
     try{collection=JSON.parse(localStorage.getItem(sessionKey))||fresh();}catch{collection=fresh();}
   }
   document.body.classList.add('game-active');
-  try{loadLevel(collection.current);}catch(error){
-    console.warn('이전 진행 상태를 열지 못했습니다.',error);collection=fresh();loadLevel(0);
+  if(!Array.isArray(collection?.slots)||!Array.isArray(collection?.best)||!CASES[collection.current]){
+    collection=fresh();
   }
+  openBriefing(collection.current,false);
 };
 window.exitSimulation=()=>{
   save();$dlg.close();document.body.classList.remove('game-active');toTop();
@@ -3376,7 +3558,7 @@ function guideText(){
     '늦게 나타난 변화는 감소의 시작을 설명하기 어려워요. 데이터에서 시점을 비교한 뒤 서로 다른 두 요인을 각각 검증하세요.',
     '인근 습지와 공통으로 달라진 요인을 찾으세요. 개체 지수가 이미 떨어진 뒤에야 변화가 시작된 항목에도 주의하세요. 두 단독 실험을 끝낸 뒤 두 항목을 동시에 선택하면 복합 실험을 할 수 있어요.'
   ];
-  return info(c.tier+' 조사 전략',difficulty[m.level])+
+  return button('reviewIntro',icon('book')+' 연구원 대화와 난이도 설명 다시 보기','soft full')+info(c.tier+' 조사 전략',difficulty[m.level])+
     `<ol class="guideList">
       <li><b>현장 조사</b>　${c.days}일과 ${c.rp} RP가 주어져요. RP는 연구 포인트예요. 조사·실험은 각각 하루가 소요돼요. 핵심 근거를 얻을 자원이 모자라면 조사가 종료돼요.</li>
       <li><b>데이터</b>　기간은 모두 조사를 시작하기 전 12주로 고정돼요. 개체 지수 100은 시작 시점의 개체수예요. 다른 관측값은 표시된 단위를 사용해요.</li>
@@ -3449,8 +3631,13 @@ root.addEventListener('click',event=>{
     case 'guide':case 'settings':case 'reset':case 'new':case 'notes':case 'fail':case 'result':return openModal(act);
     case 'close':return $dlg.close();
     case 'export':return exportCSV();
-    case 'level': if(+id!==m.level)loadLevel(+id);return;
-    case 'next':$dlg.close();loadLevel((m.level+1)%3);return;
+    case 'level': if(+id!==m.level)openBriefing(+id);return;
+    case 'reviewIntro':$dlg.close();openBriefing(m.level);return;
+    case 'preview':return pickIntro(+id);
+    case 'chapter':return pickChapter(+id);
+    case 'introBack':return leaveIntro();
+    case 'embark':return startSelected();
+    case 'next':$dlg.close();openBriefing((m.level+1)%3);return;
     case 'confirm':$dlg.close();loadLevel(m.level,createState(m.level,id==='new'?(s.variant+1)%c.samples.length:s.variant));return;
     case 'series':s.seriesKey=id;s.tab='data';break;
     case 'tab':s.tab=id;break;
@@ -3487,6 +3674,283 @@ root.addEventListener('input',event=>{
   s.answer.diff=event.target.value.replace('−','-');save();
 });
 $dlg.addEventListener('click',e=>{if(e.target===$dlg)$dlg.close();});
+
+/* 현장 브리핑. 미리 보는 난이도와 실제 조사 중인 난이도를 분리한다. */
+const intro=$('orientation');
+const guideCast=[
+  {name:'이서진',job:'현장 생태 연구원',art:`<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+ <path fill="#d4e7d9" d="M0 0h100v100H0z"/>
+ <g fill="#273836"><path d="M23 30Q7 25 8 44c1 12 5 20-3 29 11 4 23-2 27-17Z"/><path d="M24 62Q8 20 37 12c21-13 55 5 46 37l-6 17-21 12Z"/></g>
+ <path fill="#ba6643" d="M20 27q1-6 6-5l-3 14-6-3z"/>
+ <path fill="#366755" d="M7 100Q12 81 37 76l2-9 27-1 5 10q22 8 24 24Z"/>
+ <path fill="#f6f0d9" d="M36 77l19 31 16-31-9-4h-19Z"/>
+ <path fill="#f1ac7b" d="M42 61h20l1 18Q52 89 42 78Z"/>
+ <path fill="#d68160" d="M42 64h20v13q-9 0-20-13"/>
+ <path fill="#ffcd99" d="M31 46c-9-11-12 10-1 11h4q9 18 25 15 19-2 20-26l-2-15L53 19 32 32Z"/>
+ <path fill="#273836" d="M29 49Q29 10 60 14q23 6 20 28-15-3-20-14-5 9-24 14l-1 14-4-10Z"/>
+ <path fill="#42514a" d="M26 34q9-21 27-17Q39 20 26 34m36-16q11 2 15 14z"/>
+ <g fill="none" stroke="#503835" stroke-linecap="round" stroke-width="1.8"><path d="M43 42q5-3 9-1m12 0q4-2 8 1M55 61q4 3 8-1"/></g>
+ <path d="m59 49 1 6-2 1" fill="none" stroke="#d9815d" stroke-width="1.45" stroke-linecap="round"/>
+ <g fill="#303936"><ellipse cx="49" cy="49.5" rx="1.85" ry="3"/><ellipse cx="69" cy="49.5" rx="1.85" ry="3"/></g>
+ <g fill="#eb9877"><ellipse cx="41" cy="56" rx="5" ry="2.6"/><ellipse cx="73" cy="56" rx="4" ry="2.4"/></g>
+ <g stroke="#3a4945" stroke-width="2.15" fill="none"><circle cx="47" cy="50" r="9.4"/><circle cx="70" cy="50" r="9.4"/><path d="M56 49q2-2 5 0m-23-1-8-3"/></g>
+ <path fill="#639778" d="M39 70 26 79l11 4-3 6 18 14zm27 1 11 8-9 4 4 5-14 15Z"/>
+ <circle cx="31" cy="58" r="2.3" fill="#f7e7ae"/>
+ <path d="M21 84 19 102M80 84l4 18" stroke="#264a41" stroke-width="6"/>
+</svg>
+`},
+  {name:'강도현',job:'실험 연구원',art:`<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+ <path fill="#f3dfba" d="M0 0h100v100H0z"/>
+ <path fill="#3a5362" d="M4 103Q9 83 33 77l32-2q25 7 31 28Z"/>
+ <path fill="#e1e6db" d="M28 80Q41 71 66 77l-21 33Z"/>
+ <path fill="#eab083" d="M37 62h24v17c-9 8-17 9-24 1Z"/>
+ <path fill="#bb7350" d="M37 77V64l23 1q-4 9-23 12"/>
+ <path fill="#373634" d="M19 40Q16 19 47 17q36-3 31 30-2 21-17 23l-30-3Z"/>
+ <path fill="#f4bd8a" d="M22 33q-2 20 3 30 8 13 24 10 13-3 17-15 7 2 9-7c2-8-5-10-8-4V32Z"/>
+ <path fill="#373634" d="M61 37q-18 3-23-4l-11 7 1-4-7 6-2-13 52-2-2 19-4 2-2 5Z"/>
+ <path fill="#bd6c34" d="M12 34q12-9 47-5l20 8q-39 0-56 3-21 0-11-6"/>
+ <path fill="#e99c3c" d="M18 30Q21 7 50 9q26 2 28 26l-25-6Z"/>
+ <path fill="#f4ba5c" d="M15 30Q23 7 50 9q-14 1-15 20z"/>
+ <path fill="#945633" d="M51 12q11 3 11 20h-2q0-14-9-20"/>
+ <path d="M14 30q28-5 62 4l8 4-25-3-39-1q-18 1-6-4" fill="#f5b759"/>
+ <path fill="#39534b" d="m38 16 9-1 1 8-10 1z"/><path d="m40 22 3-5 3 4Z" fill="#d4d5ad"/>
+ <g stroke="#48352f" stroke-width="2.35" fill="none" stroke-linecap="round"><path d="M25 43q4-3 9-1m11 0q5-3 11 0M35 61q5 5 11 0"/></g>
+ <path d="M38 49l-2 7 3 1" stroke="#c47f53" stroke-width="1.65" stroke-linecap="round" fill="none"/>
+ <g fill="#312f31"><ellipse cx="30" cy="50" rx="1.95" ry="3.2"/><ellipse cx="50" cy="50" rx="2.1" ry="3.2"/></g>
+ <g fill="#e5a074"><ellipse cx="54" cy="56" rx="5" ry="2.5"/><ellipse cx="26" cy="56" rx="3" ry="2"/></g>
+ <path d="M64 71 48 103l27-20-6-3 4-5zm-30 1-12 5 5 3-6 5 21 18Z" fill="#638398"/>
+ <path d="M62 100h19v-8H62z" fill="#d8e5d9"/><path stroke="#47665e" stroke-width="2" d="M65 96h10"/>
+</svg>
+`}
+];
+const briefLevels=[
+  ['주원인 찾기','한 요인만 바꿔서 확인해요.'],
+  ['두 원인 비교','단독 실험 두 번의 차이를 구해요.'],
+  ['두 습지 분석','공통 변화와 복합 효과를 구분해요.']
+];
+const chapters=['사건 소개','조사와 실험','결론과 복원'];
+let previewLevel=0,returnToDesk=false,previousScroll=0,previousControl;
+function orientationScript(model){
+  const {c:d,level:n,start}=model;
+  const minimum=countsFor(n)*runCost(d.keys.slice(0,1))+(n===2?runCost(d.keys.slice(0,2)):0);
+  const counts=countsFor(n)+(n===2?1:0);
+  const ex=[
+    ['복원 성공 조건',`${d.weeks}주가 끝날 때 개체 지수가 ${d.goal} 이상이면 성공이에요. 예산을 다 쓰거나 조사한 항목을 모두 복원하면 다음 주로 넘어가요.`],
+    ['차이 계산 예시','주원인이 22점, 보조 요인이 9점을 회복시켰다면 22 − 9 = 13을 입력해요.'],
+    ['추가 효과 예시','따로 20점과 12점, 함께 28점 올랐다면 28 − (20 + 12) = −4예요. 음수도 가능해요.']
+  ][n];
+  return [
+    [
+      [
+        `요즘 ${d.site}가 조용해요. 12주 전 개구리 수를 100으로 놓고 보니 지금은 ${start}밖에 안 돼요. 무슨 일이 생긴 걸까요?`,
+        `${d.site}에서 물고기가 줄었어요. 12주 전을 100으로 잡은 어류 개체 지수가 ${start}까지 떨어졌죠. 원인이 하나뿐일까요?`,
+        `12주 전엔 두 습지의 개구리 지수가 모두 100이었어요. 그런데 ${d.site}는 ${start}까지, 인근 습지는 ${model.nearby.target?.at(-1)}까지만 떨어졌어요. 왜일까요?`
+      ][n],
+      [
+        '오늘부터 우리 팀의 연구원이 되어 주세요. 현장 단서로 원인을 짐작하고, 실험으로 확인한 뒤 직접 습지를 복원하는 거예요.',
+        '두 요인이 함께 작용한 것 같아요. 따로 실험해서 주원인과 보조 요인을 가려내고, 물고기가 돌아올 수 있게 연못을 복원해 봅시다.',
+        '두 곳에서 비슷하게 변한 요인만으로는 설명이 어려워요. 다른 두 원인을 따로, 또 함께 실험해 보고 습지를 복원해 봐요.'
+      ][n],
+      '첫 조사',
+      [
+        '‘현장 조사’에서 현장 메모를 읽고, 단서와 관련 있어 보이는 항목을 하나 눌러 보세요.',
+        '현장 메모를 읽고 후보를 조사하세요. ‘데이터’에서 어류가 줄기 전에 바뀐 요인을 찾아보세요.',
+        '현장 메모를 읽고 최소 세 항목을 조사하세요. ‘데이터’에서 두 습지의 공통 변화도 찾아요.'
+      ][n]
+    ],
+    [
+      `현장 조사는 한 항목에 2 RP예요. 조사와 실험은 한 번에 하루씩 걸리죠. 필수 실험에 쓸 ${minimum} RP와 ${counts}일은 남겨 둘까요?`,
+      [
+        '네. ‘통제 실험’에서 한 항목을 골라 회복 폭을 예상하고 3 RP로 단독 실험을 해요. 그 항목만 12주 전 값으로 되돌리는 거죠.',
+        '네. ‘통제 실험’에서 한 요인씩 골라 회복 폭을 예상한 뒤 각각 단독 실험을 해요. 한 번에 3 RP예요. 나머지 조건은 같아야 해요.',
+        '네. ‘통제 실험’에서 두 후보를 각각 단독 실험한 뒤 둘을 연달아 선택해요. 단독은 각 3 RP, 복합은 4 RP예요. 매번 회복 폭을 먼저 예상하세요.'
+      ][n],
+      '결과 읽기',
+      '실험군 평균이 52점이고 현재 환경을 유지한 대조군 평균이 40점이라면, 회복 폭은 52 − 40 = 12점이에요.'
+    ],
+    [
+      [
+        '어떤 요인을 되돌렸을 때 개체 지수가 가장 많이 올랐나요? ‘결론’에서 그 요인을 주원인으로 제출해요. 실험 기록은 자동으로 첨부돼요.',
+        '‘결론’에서 단독 회복 폭이 더 큰 요인을 주원인으로, 그다음을 보조 요인으로 골라요. 큰 값에서 작은 값을 빼서 차이도 입력하세요.',
+        '‘결론’에서 단독 효과가 큰 순서로 두 원인을 고르고, 두 습지의 공통 변화도 골라요. 추가 효과는 복합 회복 폭에서 두 단독 효과의 합을 뺀 값이에요.'
+      ][n],
+      `결론이 채택되면 ‘복원’에서 매주 + 버튼으로 예산 ${d.cap}칸을 배분하고 ‘이번 주 적용’을 눌러요. ${n?'교란이 오면 복원율이 떨어지니, 마지막 주에 두 요인 모두 75% 이상인지 확인하세요.':'한 칸마다 복원율이 25%p씩 올라요. 주원인에 먼저 투자해 보세요.'}`,
+      ...ex
+    ]
+  ];
+}
+function openBriefing(level,fromDesk=true){
+  returnToDesk=fromDesk;
+  previousScroll=window.scrollY||0;
+  previousControl=document.activeElement;
+  clearTimeout(toastId);$('notice').classList.remove('on');
+  intro.hidden=false;
+  root.classList.add('briefing');
+  intro.innerHTML=`<div class="brNav"><div class="brBound">
+      ${button('introBack',icon('back')+(fromDesk?'조사실':'메인'),'brBack')}
+      <h2 tabindex="-1" id="brTitle">현장 브리핑</h2>
+      <div class="brRoute" aria-label="게임 진행 순서">${Object.entries(tabs).map(([id,word])=>`<span>${icon(id)}${word}</span>`).join(icon('arrow'))}</div>
+      <button type="button" class="brQuick" data-act="embark" id="quickGo">바로 시작</button>
+    </div></div>
+    <div class="brGrid brBound">
+      <div class="brStory"><div class="brHero">
+        <div class="brScape" aria-hidden="true"><svg viewBox="0 0 760 225" preserveAspectRatio="xMaxYMid slice" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="bs" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--sky)"/><stop offset=".66" stop-color="var(--light)"/></linearGradient>
+  <linearGradient id="bw" x1="0" y1="0" x2=".1" y2="1"><stop stop-color="#b7dace"/><stop offset="1" stop-color="#488e87"/></linearGradient>
+  <linearGradient id="bv" x1=".08" y1=".5" x2=".64" y2=".5"><stop offset=".11" stop-color="var(--paper)"/><stop offset=".52" stop-color="var(--paper)" stop-opacity=".83"/><stop offset="1" stop-color="var(--paper)" stop-opacity="0"/></linearGradient>
+  <path id="bt" d="M-1 0v-7h-6l3-6h-2l3-6h-2l4-8h-1l3-8 3 10H2l4 8H4l4 8H5l3 3H1v6Z"/>
+  <g id="btg"><use href="#bt" x="4"/><use href="#bt" x="18" transform="scale(1.2)"/><use href="#bt" x="31" y="-1"/><use href="#bt" x="14" transform="scale(.82)"/><use href="#bt" x="57" transform="scale(.73)"/></g>
+  <g id="grass">
+    <path d="M0 0q-2-38-21-69Q-2-52 4-11q0-49-5-61Q8-54 8-9q6-38 29-55Q15-39 12-8q7-20 27-26Q22-21 18 0ZM-6 0q-12-29-28-35Q-8-30 0 0"/>
+    <path d="M9 0q6-49 12-80M-1 0q-8-35-18-71" stroke="currentColor" stroke-width="1.7" fill="none"/>
+    <path d="M20-74l4-18M-17-64l-7-19" stroke-linecap="round" stroke="#a46737" stroke-width="5"/>
+  </g>
+  <g id="pad"><path d="M0 0l17-2Q5-6-12-3q-16 3-1 6 15 3 29-2Z"/><path d="M-13 0Q-10-2-4-2" stroke="#d2e39a" stroke-width="1" fill="none"/></g>
+  <g id="bird" fill="none" stroke="#3f6767" stroke-width="2" stroke-linecap="round"><path d="M-12-4Q-4-5 0 0Q4-6 11-7"/></g>
+ </defs>
+ <path fill="url(#bs)" d="M0 0h760v225H0z"/>
+ <circle cx="497" cy="59" r="45" fill="#fff9ce" opacity=".19"/><circle cx="497" cy="59" r="29" fill="#fffce3"/>
+ <path fill="#fff" opacity=".55" d="M420 45h-95q6-3 32-4c10-16 32-11 37-3q18-1 26 7m340-5H627q9-5 29-6c10-16 36-18 46-3q29-2 58 9m-266 26h-72q6-2 26-4 16-9 29 0z"/>
+ <path d="M120 126Q175 88 250 98T353 86Q390 53 438 83T550 93C608 72 629 43 659 63S700 56 761 47V147H120Z" fill="#94b2a8" opacity=".58"/>
+ <path d="M217 130q68-52 119-38t49 8c44-13 68-9 114 12 62 19 131-61 200-26q41-22 61-24v80H215Z" fill="#75a196" opacity=".78"/>
+ <path d="M220 115q49-3 95-15t96 7q52 15 119 13c86-3 145-33 230-27v47H240Z" fill="#497f71"/>
+ <g fill="#497f71">
+  <use href="#btg" transform="translate(359 110) scale(.65)"/><use href="#btg" transform="translate(394 111) scale(.48)"/>
+  <use href="#btg" transform="translate(610 117) scale(.61)"/><use href="#btg" transform="translate(637 109) scale(.71)"/>
+  <use href="#btg" transform="translate(682 102) scale(.92)"/><use href="#btg" transform="translate(723 99) scale(1.26)"/>
+ </g>
+ <path d="M184 130q169-16 250-6t150 0l176-18v42H220" fill="#9aba7e"/>
+ <path d="M0 134Q452 128 544 132l216-3v108H0Z" fill="url(#bw)"/>
+ <path d="M135 119q43-21 163-2 18 11 99 8l50 10-311 5zm423 12q31-7 53-9l64 2 85-20v40h-70z" fill="#457a5a"/>
+ <path d="M590 128l66-2v-4h13v-2h40v20l-83-3z" fill="#729c66"/>
+ <g transform="translate(581 96)">
+  <path d="M0 34V0h41v36M3 14l35 19M4 33l33-19m-44 1h54" stroke="#3b5f58" stroke-width="3" fill="none"/>
+  <path fill="#ad7442" d="M-3-13h48v26H-3z"/><path fill="#e5bc79" d="M-3-13h34v26H-3z"/>
+  <path d="M-11-10 7-25h28L51-10Z" fill="#265558"/>
+  <path fill="#497778" d="m-11-10 18-15h11l17 15z"/>
+  <path fill="#245259" d="M1-7h26V4H1zM35-7h6V4h-6Z"/><path stroke="#e5bc79" stroke-width="2" d="M10-10V5m8-15V5"/>
+  <path d="M-7 14h56M41-11v-26" stroke="#3b5f58" stroke-width="2"/><path fill="#e87c41" d="M42-37l14 3-14 4Z"/>
+  <path d="M-21 35 0 15M-15 35 4 16m38 4 66 5m-42-4v11m25-8v9" fill="none" stroke="#364f47" stroke-width="2"/>
+ </g>
+ <g opacity=".28" fill="#346d66"><path d="M584 134l6 16h30l7-15m-306 1 78 12 19-13m251 4 67 23 36-19z"/></g>
+ <g fill="none" stroke-linecap="round" stroke="#ebf1c2" stroke-width="1.6">
+  <path d="M457 134h60m-46 4h41m-74 6h43m-9 1h24m8 0h12m-55 6h49m-3 3h13m-34 5h30m-42 6h21m4 8h19m-133-30h21m11 8h31m-37 6h14m8 13h33m-14 7h24m90-32h69m-46 4h45m-29 25h47m-9 3h12m56-27h49" opacity=".82"/>
+  <path d="M332 180h64m19 16h44m-7 13h34m12 12h39m60-19h53m-18-11h74m-137 20h41m64-36h34" opacity=".5"/>
+ </g>
+ <use href="#bird" transform="translate(405 42) scale(.69) rotate(-15)"/><use href="#bird" transform="translate(431 56) scale(.52)"/><use href="#bird" transform="translate(544 33) scale(.58) rotate(10)"/>
+ <g fill="#29634e"><use href="#pad" transform="translate(374 170) scale(1.34)"/><use href="#pad" x="404" y="175"/><use href="#pad" x="479" y="193"/><use href="#pad" x="641" y="182"/><use href="#pad" transform="translate(462 217) scale(1.7)"/></g>
+ <g fill="#739e56"><use href="#pad" transform="translate(395 184) scale(1.52)"/><use href="#pad" x="448" y="195"/><use href="#pad" x="414" y="211"/><use href="#pad" transform="translate(646 211) scale(1.55)"/></g>
+ <path d="M394 183q-10-1-12-8 6-1 10 3l2-9q4 2 5 8l8-4q-1 9-13 10" fill="#fff6f3"/>
+ <g class="egret" transform="translate(544,114)">
+   <g fill="none" stroke="#d2edd6" stroke-width="1.35" opacity=".8"><ellipse cx="28" cy="79" rx="23" ry="3"/><path d="M0 76q-16 7 21 9m7 0q28-1 32-5"/></g>
+   <path d="M24 78V60l6-18m-3-1 5 19 7 19" fill="none" stroke="#334f50" stroke-width="2.8"/>
+   <path d="M18 36C34 25 43 28 72 34L52 44q-13 11-31 7C-2 47-7 39 6 19Q13 6 0 7L-6 2C2-12 25-1 14 18Q3 36 18 36Z" fill="#fffefa"/>
+   <path d="M16 36q16-12 34-5l21 3-26 8 9-1q-25 17-38-5" fill="#e4efea"/>
+   <path d="M15 34q12-12 29-5t25 5q-39 14-54 0" fill="#fffff5"/>
+   <path d="M-4 1-26 5-3 6 1 4Z" fill="#e49b3d"/><circle cx="1" cy="2" r="1.7" fill="#313b40"/>
+   <path d="M9 1q7-2 16 5" stroke="#fff" fill="none"/>
+ </g>
+ <path fill="#305f4a" d="M0 170q190-17 260 19 40 22 112 19l56 18H0Zm611 55q53-17 87-13l62-31v34l-6 12Z"/>
+ <g color="#346244" fill="#386f53">
+  <use href="#grass" transform="translate(716 210) scale(1.3)"/><use href="#grass" transform="translate(679 221) scale(.8)"/>
+  <use href="#grass" transform="translate(295 204) scale(.8)"/>
+ </g>
+ <g color="#c1964a" fill="#abc663"><use href="#grass" transform="translate(323 220) scale(.63)"/><use href="#grass" transform="translate(751 213) scale(.89)"/></g>
+ <g color="#214f40" fill="#194f40"><use href="#grass" transform="translate(726 236) scale(.95)"/><use href="#grass" transform="translate(666 232) scale(.43)"/></g>
+ <path fill="url(#bv)" d="M0 0h760v225H0z"/>
+</svg>
+</div>
+        <div class="brHeading" id="brHeading"></div>
+      </div>
+      <section class="brTalk" aria-label="연구원 대화">
+        <div class="brSteps" role="group" aria-label="설명 선택" id="brSteps"></div>
+        <div id="brLines" aria-live="polite" aria-atomic="true"></div>
+        <div class="brPages" id="brPages"></div>
+      </section>
+      </div><div class="brSidebar"><div class="brChoose">
+        <h3>난이도 선택</h3>
+        <div class="brLevels" role="group" aria-label="난이도 미리 보기" id="brLevels"></div>
+      </div>
+      <section class="brFacts" aria-label="선택한 사건의 조건" id="brFacts"></section></div>
+    </div>`;
+  pickIntro(level,true);
+  toTop();$('brTitle').focus?.({preventScroll:true});
+}
+function pickIntro(index,first=false){
+  if(!CASES[index])return;
+  previewLevel=index;
+  intro.dataset.tier=index;
+  const d=CASES[index],slot=collection.slots[index];
+  const variant=Number(slot?.variant)||0,model=makeModel(index,variant);
+  const saved=slot&&(slot.day||slot.notes?.length>1||slot.phase!=='research'||variant!==0);
+  const review=saved&&['failed','won','setback'].includes(slot.phase);
+  const action=review?'기록 보기':saved?'이어하기':'시작하기';
+  const remaining=hintLimit(index)-(slot?.notes?.filter(h=>h.kind==='tutor').length||0);
+  const status=saved?({research:`조사 ${Number(slot.day)}일 경과`,restore:`복원 ${Number(slot.recovery?.history?.length||0)}주 경과`,won:'복원 성공',failed:'조사 종료',setback:'복원 목표 미달'})[slot.phase]:'';
+  $('brHeading').innerHTML=`<div class="brLocation">${icon('pin')}${d.site} <i></i>${d.id}</div>
+    <h3>${d.title}</h3><div class="brReading">${d.animal} 개체 지수 <b>100 ${icon('arrow')} ${model.start}</b></div>`;
+  $('brLevels').innerHTML=CASES.map((item,i)=>`<button type="button" data-act="preview:${i}" aria-pressed="${index===i}" class="brLevel">
+    <span class="brTier"><span class="steps">${[0,1,2].map(k=>`<i class="${k<=i?'fill':''}"></i>`).join('')}</span>${item.tier}</span>
+    <span class="brFocus">${briefLevels[i][0]}</span><span class="brRadio">${index===i?icon('check'):''}</span>
+    <span class="brShort">${briefLevels[i][1]}</span></button>`).join('');
+  $('quickGo').innerHTML=(saved?action:'바로 시작')+icon('arrow');
+  $('brFacts').innerHTML=`<div class="brRules" aria-live="polite">
+       <div>${icon('calendar')}<span>조사 기간</span><b>${d.days}일</b></div>
+       <div>${icon('rp')}<span>연구 포인트</span><b>${d.rp} RP</b></div>
+       <div>${icon('claim')}<span>결론 제출</span><b>${d.tries}회</b></div>
+       <div>${icon('bulb')}<span>AI 힌트</span><b>${index?hintLimit(index)+'회':'무제한'}</b></div>
+     </div>
+     <div class="brWin">${icon('flag')}<div><strong>${d.weeks}주 후 개체 지수 ${d.goal} 이상</strong>
+       <p>${index?'주원인과 보조 요인 각각 75% 이상 복원':'주원인을 찾아 개구리 서식지 복원'}</p></div></div>
+     <div class="brBottom">
+       <small>${saved?`표본 0${variant+1} · ${status}${index&&!review?' · 힌트 '+remaining+'회 남음':''}`:'난이도별로 진행 기록이 따로 저장돼요.'}</small>
+       ${button('embark',d.tier+' '+action+icon('arrow'),'brGo')}
+     </div>`;
+  pickChapter(0,true);
+  if(!first)$('brLevels').querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
+}
+function pickChapter(num,first=false){
+  if(!Number.isInteger(num)||num<0||num>=chapters.length)return;
+  const model=makeModel(previewLevel,collection.slots[previewLevel]?.variant||0);
+  const text=orientationScript(model)[num];
+  $('brSteps').innerHTML=chapters.map((label,i)=>`<button type="button" data-act="chapter:${i}" aria-pressed="${i===num}"><span>${i+1}</span>${label}</button>`).join('');
+  $('brLines').innerHTML=guideCast.map((p,i)=>`<div class="brLine">
+    <div class="brAvatar" aria-hidden="true">${p.art}</div>
+    <div><div class="brWho">${p.name} <small>${p.job}</small></div><p>${text[i]}</p></div>
+  </div>`).join('')+`<div class="brClue">${icon(num===0?'field':num===1?'lab':previewLevel?'data':'flag')}<div><b>${text[2]}</b> ${text[3]}${num<2?`<span class="brTip">${num===0?'막히면 ‘힌트 받기’를 눌러 보세요. 조사 기간, RP, 점수는 그대로예요.':'필수 근거를 모을 시간이나 연구 포인트(RP)가 부족하면 조사가 끝나요.'}</span>`:''}</div></div>`;
+  $('brPages').innerHTML=`<div>${num?button('chapter:'+(num-1),icon('back')+'이전','brPrev'):'<span class="brIndex">연구원 대화</span>'}
+    <span class="brNum">${num+1} / 3</span></div>
+    ${num<2?button('chapter:'+(num+1),'다음 설명'+icon('arrow'),'brNext'):button('chapter:0',icon('reset')+'처음부터 보기','brNext')}`;
+  if(!first){
+    $('brSteps').querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
+    const y=$('brSteps').getBoundingClientRect().top;
+    if(y<0)$('brSteps').scrollIntoView?.({block:'start',behavior:'instant'});
+  }
+}
+function closeBrief(){
+  intro.hidden=true;
+  intro.innerHTML='';
+  root.classList.remove('briefing');
+}
+function leaveIntro(){
+  closeBrief();
+  if(!returnToDesk){document.body.classList.remove('game-active');toTop();}
+  else window.scrollTo({top:previousScroll,behavior:'instant'});
+  if(previousControl?.isConnected)previousControl.focus?.({preventScroll:true});
+}
+function startSelected(){
+  const index=previewLevel;
+  if(returnToDesk&&index===s.level){leaveIntro();return;}
+  closeBrief();
+  try{loadLevel(index);}catch(error){
+    console.warn('저장된 사건을 열지 못했어요.',error);
+    loadLevel(index,createState(index));
+  }
+  $('tiers').querySelector('[aria-pressed="true"]')?.focus({preventScroll:true});
+  if(s.phase==='failed')openModal('fail');
+  if(s.phase==='setback'||s.phase==='won')openModal('result');
+}
 
 })();
   const healthScore =
